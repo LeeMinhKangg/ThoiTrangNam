@@ -1,0 +1,71 @@
+.help-body {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    padding: 80px 120px;
+}
+
+.help-left {
+    flex: 1;
+}
+
+.title-help-1 {
+    margin: 40px 0px 0px 20px;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+.title-help-2 {
+    margin: 20px 20px 0 20px;
+    font-size: 20px;
+}
+
+.help-avatar img {
+    width: 300px;
+    height: 300px;
+    border-radius: 150px;
+    margin: 20px 0px 0px 20px;
+}
+
+.help-right {
+    flex: 1;
+    background-color: rgb(225, 225, 225);
+    height: 80%;
+    color: black;
+}
+
+.table-email {
+    margin: 40px 30px;
+}
+
+.table-email label {
+    font-size: 18px;
+}
+
+.submit-email {
+    padding: 15px 35px;
+    cursor: pointer;
+    background-color: rgb(194, 194, 194);
+    border: none;
+    font-size: 15px;
+    margin-top: 10px;
+    transition: background-color 0.2s;
+}
+
+.input-help {
+    text-indent: 10px;
+    font-family: Roboto;
+}
+
+.input-help:focus {
+    outline: none;
+}
+
+.input-help::placeholder {
+    color: #b8b8b8; 
+    font-weight: lighter;
+}
+
+.submit-email:hover {
+    background-color: rgb(147, 147, 147);
+}

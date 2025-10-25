@@ -1,0 +1,79 @@
+.right-checkout {
+    flex: 2;
+    margin-top: 40px;
+    background-color: #f3f2ee;
+    padding: 30px 25px;
+    height: 610px;
+}
+
+.checkout-title {
+    font-weight: 700;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.right-checkout > hr {
+    border: 1px solid rgb(219, 219, 219);
+}
+
+.product-checkout-title {
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.list-product-checkout {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.checkout-subtotal,
+.checkout-total {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.method-pay {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    margin-top: 20px;
+}
+
+.list-method div {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.list-method input {
+    margin-right: 10px;
+    width: 15px;
+    height: 15px;
+    cursor: pointer;
+}
+
+.list-method label {
+    cursor: pointer;
+}
+
+.button-checkout button {
+    font-size: 14px;
+    color: #ffffff;
+    background: #111111;
+    font-weight: 700;
+    border: none;
+    text-transform: uppercase;
+    display: inline-block;
+    padding: 14px 30px;
+    width: 100%;
+    margin-top: 10px;
+    cursor: pointer;
+}

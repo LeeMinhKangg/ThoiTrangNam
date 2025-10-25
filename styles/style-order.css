@@ -1,0 +1,196 @@
+.body-order {
+    padding: 40px 12%;
+}
+
+.order-menu {
+    display: flex;
+    flex-direction: row;
+    background-color: #f3f2ee;
+    font-weight: 600;
+    font-size: 17px;
+}
+
+.order-menu div {
+    flex: 1;
+    text-align: center;
+    padding: 10px 0;
+    cursor: pointer;
+    border-bottom: 2px solid white;
+}
+
+.order-menu > div:nth-child(1){
+    border-color: red;
+    color: red;
+}
+
+.search-order {
+    margin-top: 10px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    background-color: #f3f2ee;
+}
+
+.search-order img {
+    width: 25px;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.search-order input {
+    width: 96%;
+    height: 70%;
+    border: none;
+    font-size: 16px;
+    background-color: #f3f2ee;
+}
+
+.search-order input:focus {
+    outline: none;
+}
+
+.list-order {
+    background-color: #f3f2ee;
+    margin-top: 10px;
+    padding: 20px 20px;
+}
+
+.list-order hr {
+    border: 1px solid rgb(234, 234, 234);
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
+
+.top-list {
+    display: flex;
+    flex-direction: row;
+}
+
+.top-list-left {
+    flex: 3;
+    font-weight: 700;
+}
+
+.top-list-right {
+    display: flex;
+    flex-direction: row;
+    flex: 2;
+    justify-content: end;
+}
+
+.top-list-right > div:first-child {
+    margin-right: 10px;
+    border-right:  1px solid rgb(168, 168, 168);
+    padding-right: 15px;
+    color: rgb(11, 168, 89);
+    font-weight: 600;
+}
+
+.top-list-right > div:nth-child(2){
+    color: red;
+    font-weight: 600;
+}
+
+.order-product {
+    display: flex;
+    flex-direction: row;
+}
+
+.image-order {
+    width: 100px;
+    /* background-color: red; */
+    height: 100px;
+}
+
+.image-order img {
+    width: 100%;
+    height: 100%;
+}
+
+.information-order {
+    flex: 1;
+    /* background-color: yellow; */
+    padding-left: 10px;
+}
+
+.information-order > div:nth-child(1) {
+    font-weight: 600;
+}
+
+.information-order > div:nth-child(2) {
+    color: gray;
+    margin: 5px 0 5px 0;
+}
+
+.information-order > div:nth-child(3) {
+    font-weight: 600;
+}
+
+.cost-order {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.cost-order-old {
+    color: gray;
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+
+.cost-order-discount {
+    color: red;
+}
+
+.total-order {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    align-items: center;
+}
+
+.order-total-money {
+    margin-left: 20px;
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 600;
+    color: gray;
+    text-decoration: line-through;
+}
+
+.order-remaining {
+    display: flex;
+    align-items: center;
+}
+
+.order-remaining span {
+    font-weight: 600;
+    font-size: 23px;
+    color: red;
+    margin-left: 5px;
+}
+
+.button-order {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: end;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.button-order button {
+    border: none;
+    top: 0;
+    right: 0;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: #111111;
+    padding: 12px 30px;
+    font-family: "Nunito Sans", sans-serif;
+    cursor: pointer;
+    border-radius: 2px;
+    margin-left: 20px;
+}

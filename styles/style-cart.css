@@ -1,0 +1,271 @@
+.address-cart {
+    background-color: #f3f2ee;
+    padding: 40px 12%;
+}
+
+.cart-address {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-size: 15px;
+}
+
+.cart-address img {
+    margin: 0 6px;
+}
+
+.address-cart > div:first-child {
+    color: rgb(17, 17, 17);
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.cart-address div {
+    cursor: pointer;
+}
+
+.cart-product {
+    padding: 100px 12% 80px 12%;  
+    display: flex;
+    flex-direction: row;
+}
+
+.list-cart {
+    flex: 4;
+}
+
+.pay-cart {
+    flex: 2;
+}
+
+.list-cart > div:first-child {
+    display: flex;
+    flex-direction: row;
+    font-weight: 700;
+}
+
+.item-cart {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* background-color: yellow; */
+    height: 96px;
+}
+
+.item-image {
+    width: 17%;
+    height: 100%;
+    /* background-color: red; */
+}
+
+.item-image img {
+    height: 100%;
+}
+
+.item-name {
+    width: 35%;
+}
+
+.item-name {
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.item-name > div:first-child {
+    color: #111111;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.attribute-cart {
+    color: 111111;
+    font-size: 15px;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.item-quantity {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    width: 24%;
+}
+
+.item-quantity img {
+    width: 10px;
+    cursor: pointer;
+}
+
+.item-quantity input {
+    border: none;
+    text-align: center;
+    width: 50px;
+    margin: 0 2px;
+    color: #111111;
+    font-size: 16px;
+}
+
+.item-quantity input:focus {
+    outline: none;
+}
+
+.cost-x {
+    width: 24%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.item-cost {
+    color: #111111;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.item-hr {
+    margin: 0;
+    margin: 30px 0;
+    border: 1px solid rgb(240, 240, 240);
+    width: 97%;
+}
+
+.item-x {
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 25px;
+    background: #f3f2ee;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.item-x img {
+    width: 12px;
+}
+
+.list-cart > hr {
+    margin: 0;
+    margin: 30px 0;
+    border: 1px solid rgb(240, 240, 240);
+    width: 97%;
+}
+
+.button-continue {
+    color: #111111;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    border: 1px solid #e1e1e1;
+    padding: 14px 35px;
+    background-color: white;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    cursor: pointer;
+}
+
+.pay-cart {
+    /* background-color: lightcoral; */
+}
+
+.pay-cart > div {
+    margin-left: 10px;
+}
+
+.pay-cart > div:first-child {
+    color: #111111;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.code-discount {
+    height: 50px;
+    position: relative;
+    margin-top: 30px;
+}
+
+.code-discount input {
+    border: none;
+    height: 100%;
+    width: 65%;
+    font-size: 14px;
+    color: #b7b7b7;
+    border: 1px solid #e1e1e1;
+    padding-left: 20px;
+}
+
+.code-discount input:focus {
+    outline: none;
+}
+
+.code-discount button {
+    height: 103%;
+    width: 30%;
+    border: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    color: #ffffff;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: #111111;
+    /* padding: 0 30px; */
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    cursor: pointer;
+}
+
+.cart-total {
+    background: #f3f2ee;
+    padding: 35px 40px 40px;
+    margin-top: 60px;
+}
+
+.cart-total > div:first-child {
+    font-size: 16px;
+}
+
+.total-extra {
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    margin-top: 15px;
+    justify-content: space-between;
+    align-items: center;
+    color: #444444;
+}
+
+.total-end {
+    display: flex;
+    flex-direction: row;
+    font-size: 16px;
+    margin-top: 10px;
+    justify-content: space-between;
+    align-items: center;
+    color: #444444;
+}
+
+.extra-money,
+.total-money {
+    font-weight: 700;
+    color: #e53637;
+}
+
+.cart-total input {
+    border: none;
+    padding: 12px 43px;
+    text-align: center;
+    letter-spacing: 2px;
+    background-color: black;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 30px;
+    cursor: pointer;
+}

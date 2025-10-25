@@ -1,0 +1,564 @@
+/* phan loai */
+.database-top {
+    background-color: #ef4056;
+    height: 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bolder;
+}
+
+.database-body {
+    background-color: gray;
+    display: flex;
+    flex-direction: row;
+    height: 92%;
+}
+
+.body-left {
+    background-color: rgb(46, 148, 206);
+    background-image: url('../images/background-left.jpg');
+    flex: 3;
+    overflow: scroll;
+}
+
+.title-data {
+    /* background-color: blueviolet; */
+    font-size: 17px;
+    height: 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.input-data {
+    /* background-color: blueviolet; */
+    padding-left: 8px;
+    height: 92%;
+}
+
+.table-input table tr td {
+    padding: 8px 0;
+}
+
+.submit-database input,
+.submit-database button {
+    background-color: rgb(46, 164, 79);
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor:pointer;
+    transition: box-shadow 0.2s;
+    margin-right: 10px;
+}
+
+.submit-database input:hover,
+.submit-database button:hover {
+    box-shadow: 0 10px 10px rgba(0,0,0,0.15);
+}
+
+.search-right {
+    background-color: #38b7e4;
+    height: 10%;
+    padding-left: 10px;
+    font-size: 15px;
+}
+
+.button-search {
+    background-color: rgb(46, 164, 79);
+    width: 70px;
+    height: 25px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor:pointer;
+    transition: box-shadow 0.2s;
+    margin-right: 10px;
+}
+
+.button-search:hover {
+    box-shadow: 0 10px 10px rgba(0,0,0,0.15);
+}
+
+.table-database {
+    background-color: #43df7a;
+    height: 90%;
+    padding: 10px 10px;
+    overflow: scroll;
+}
+
+.table-database-extra {
+    background-color: #43df7a;
+    height: 75%;
+    padding: 10px 10px;
+    overflow: scroll;
+}
+
+/* right */
+
+.body-right {
+    background-color: aqua;
+    flex: 7;
+    overflow-x: scroll;
+    /* overflow-y: hidden; */
+}
+
+/* Table Style */
+
+.icon-table {
+    width: 30px;
+    cursor: pointer;
+}
+
+.img-table {
+    /* width: 150px; */
+    height: 70px;
+}
+
+.image-center {
+    text-align: center;
+}
+
+.content-table {
+    border-collapse: collapse;
+    width: 100%;    
+
+    font-size: 0.9em;
+    /* min-width: 400px;
+    overflow: hidden; */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+}
+
+.content-table thead tr {
+    background-color: #009879;
+    color: #ffffff;
+    /* text-align: left; */
+    font-weight: bold;
+}
+
+.content-table th,
+.content-table td {
+    padding: 12px 15px;
+}
+
+.content-table tbody {
+    background-color: lightgreen;
+    color: black;
+}
+
+.content-table, .content-table th, .content-table td {
+    /* border: 1px solid red; */
+}
+
+.content-table tr td:last-child {
+    text-align: center;
+}
+
+/* select2 */
+.select2-results__option {
+    color: black; 
+}
+
+/* name table */
+
+.table-name {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 8%;
+    background-color: rgb(201, 201, 201);
+    color: black;
+    width: 40%;
+    margin-left: 30%;
+    border-radius: 10px;
+}
+
+
+h2 {
+    position: relative;
+    font-size: 2vw;
+    color: #252839;
+    -webkit-text-stroke: 0.05vw #383d52;
+    text-transform: uppercase; 
+}
+
+h2::before {
+    content: attr(data-text);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+    /* color: #01fe87; */
+    color: #01cbfe;
+    -webkit-text-stroke: 0vw #383d52;
+    overflow: hidden;
+    border-right: 2px solid #01cbfe;
+    animation: animate 4s linear infinite;
+}
+
+@keyframes animate {
+    0%,10%,100%
+    {   
+        width: 0;
+    }
+    70%,90%
+    {
+        width: 100%;
+    }
+}
+
+/* Thong Ke */
+.title-statistics {
+    width: 70%;
+    height: 50%;
+    position: absolute;
+    z-index: 2;
+    top: 40%;
+    left: 25%;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    box-shadow: 0px 0px 3px 3px rgba(67, 57, 57, 0.5);
+    visibility: hidden;
+}
+
+.exit-thongke {
+    position: absolute;
+    right: 2px;
+    top: 2px;
+    cursor: pointer;
+}
+
+.exit-thongke img {
+    width: 40px;
+}
+
+.title-thongke {
+    font-weight: bold;
+    font-size: 24px;
+    text-align: center;
+    margin-top: 10px;
+}
+
+/* input */
+/* input {
+    border: none;
+} */
+
+input:focus {
+    outline: none;
+}
+
+select:focus {
+    outline: none;
+}
+
+textarea:focus {
+    outline: none;
+}
+
+select {
+    cursor: pointer;
+}
+
+input[type*=date] {
+    cursor: pointer;
+}
+
+input[type*=file] {
+    cursor: pointer;
+}
+
+textarea {
+    resize: none;
+}
+
+/* check input */
+.note-username,
+.note-password {
+    position: absolute;
+    /* width: 220px; */
+    /* background-color: red; */
+    color: red;
+    left: 54%;
+    /* font-style: italic; */
+    font-weight: bold;
+    background-color: rgb(159, 159, 159);
+    z-index: 1;
+    border-radius: 2px 2px 2px 2px;
+}
+
+.arrow-username,
+.arrow-password {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+    background-color: rgb(159, 159, 159);
+    left: 54%;
+    transform: rotate(70deg);
+    z-index: 0;
+    border-radius: 10px;
+    visibility: hidden;
+}
+
+/* hang hoa */
+
+.enter-detail {
+    position: absolute;
+    left: 40%;
+    top: -15%;
+    z-index: 2;
+    background-color: white;
+    padding: 5px 10px;
+    width: 350px;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    font-weight: 700;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 2px 2px 2px 10px;
+}
+
+.enter-detail::after {
+    content: '';
+    position: absolute;
+    top: 98%;
+    left: 4%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid white;
+}
+
+.enter-detail button,
+.update-hhtt button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 2px;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    font-weight: 700;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.attribute {
+    position: absolute;
+    left: 10%;
+    width: 80%;
+    height: 80%;
+    top: 0%;
+    z-index: 3;
+    border: 1px solid gray;
+    border-radius: 5px;
+    background-color: white;
+    color: black;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.4s;
+    padding: 0 10px;
+}
+
+
+
+.x-attribute {
+    width: 30px;
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    cursor: pointer;
+}
+
+.attribute-name {
+    font-weight: 700;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.attribute-title {
+    font-weight: 700;
+    text-align: center;
+    font-size: 20px;
+    margin-top: 5px;
+}
+
+.attribute-input {
+    display: flex;
+    flex-direction: row;
+    padding: 10px 10px;
+    margin-top: 10px;
+    border: 1px solid rgb(208, 208, 208);
+    border-radius: 5px;
+}
+
+.attribute-input label {
+    font-weight: 600;
+}
+
+.submit-attribute {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.div-table-attribute {
+    width: 98%;
+    height: 48%;
+    padding: 5px 10px 5px 10px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    overflow: auto;
+}
+
+/* Update TTDB */
+.update-status {
+    position: absolute;
+    right: 40%;
+    top: -7%;
+    z-index: 2;
+    background-color: white;
+    padding: 5px 10px;
+    width: 250px;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    font-weight: 700;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 2px 2px 10px 2px;
+}
+
+.update-status::after {
+    content: '';
+    position: absolute;
+    top: 98%;
+    right: -2%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-top: 10px solid white;
+}
+
+.update-status button {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 2px;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    font-weight: 700;
+    margin-left: 22px;
+    cursor: pointer;
+}
+
+.div-update-status {
+    position: absolute;
+    z-index: 2;
+    background-color: white;
+    padding: 5px 10px;
+    width: 250px;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    font-weight: 700;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    border-radius: 2px 2px 2px 2px;
+    top: 80%;
+    left: 55%;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.button-update-status {
+    background-color: black;
+    color: white;
+    border: none;
+    padding: 5px 20px;
+    border-radius: 2px;
+    font-family: "Nunito Sans", sans-serif;
+	-webkit-font-smoothing: antialiased;
+    font-weight: 700;
+    margin-left: 22px;
+    cursor: pointer;
+}
+
+.show-salary {
+    width: 500px;
+    height: 500px;
+    position: absolute;
+    z-index: 5;
+    background-color: rgb(242, 235, 235);
+    border-radius: 5px;
+    top: 22%;
+    left: 40%;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity 0.3s;
+    color: black;
+}
+
+.fast-top {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    margin-top: 10px;
+}
+
+.fast-top div {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.fast-top img{
+    position: absolute;
+    width: 30px;
+    right: 4px;
+    top: 6px;
+    cursor: pointer;
+}
+
+.fast-body {
+    border: 1px solid rgb(103, 103, 103);
+    border-radius: 4px;
+    margin: 10px 20px;
+    padding: 10px 25px;
+    overflow: auto;
+}
+
+.submit-fast {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.submit-fast input {
+    background-color: rgb(46, 164, 79);
+    width: 100px;
+    height: 35px;
+    border-radius: 5px;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor:pointer;
+    transition: box-shadow 0.2s;
+    margin-right: 10px;
+}

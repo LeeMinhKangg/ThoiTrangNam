@@ -1,0 +1,119 @@
+.bill-top {
+    height: 8%;
+    background-color: rgb(11, 142, 35);
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    font-size: 21px;
+    font-weight: bold;
+}
+
+.bill-body {
+    height: 92%;
+    background-color: rgb(8, 83, 103);
+}
+
+.bill-container-update {
+    /* border: 1px solid red; */
+}
+
+.bill-title-input {
+    font-size: 18px;
+    font-weight: bold;
+    /* border: 1px solid red; */
+    padding: 10px 0 10px 10px;
+}
+
+.info-bill-input {
+    display: flex;
+    flex-direction: row;
+    border: 2px solid gray;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
+    padding: 10px 0 10px 10px;
+    margin: 0 10px 0 10px;
+    position: relative;
+}
+
+.info-bill-left {
+    flex: 1;
+}
+
+.info-bill-mid{
+    flex: 1;
+}
+
+.info-bill-right {
+    flex: 1;
+}
+
+.bill-submit-info {
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    padding: 10px 10px 10px 0;
+}
+
+.search-bill-big {
+    padding: 5px 0 5px 20px;
+    border: 2px solid gray;
+    width: 430px;
+    margin-left: 10px;
+    border-radius: 10px;
+
+    position: absolute;
+}
+
+.table-bill-big {
+    margin: 10px 10px 0 10px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid grey;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    overflow: scroll;
+    /* scrollbar-color: rgba(0, 0, 0, 0.5) rgba(0, 0, 0, 0.1);
+    scrollbar-width: thin; */
+    height: 45%;
+}
+
+.table-new {
+    margin: 10px 10px 0 10px;
+    padding: 10px;
+    border-radius: 20px;
+    border: 2px solid grey;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    overflow: scroll;
+    /* scrollbar-color: rgba(0, 0, 0, 0.5) rgba(0, 0, 0, 0.1);
+    scrollbar-width: thin; */
+    height: 52%;
+}
+
+.content-table-bill-big {
+    border-collapse: collapse;
+    width: 100%;    
+
+    font-size: 0.9em;
+    /* min-width: 400px;
+    overflow: hidden; */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+    overflow: scroll;
+}
+
+.content-table-bill-big thead tr {
+    background-color: #009879;
+    color: #ffffff;
+    /* text-align: left; */
+    font-weight: bold;
+}
+
+.content-table-bill-big th,
+.content-table-bill-big td {
+    padding: 12px 15px;
+}
+
+.content-table-bill-big tbody {
+    background-color: lightgreen;
+    color: black;
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barcode Scanner</title>
+    <!-- Sử dụng thư viện JsBarcode từ CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.0/dist/JsBarcode.all.min.js"></script>
+    <!-- Sử dụng thư viện QuaggaJS từ CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/quagga@0.12.1/dist/quagga.min.js"></script>
+</head>
+<body>
+
+<!-- Thẻ video để hiển thị hình ảnh từ camera -->
+<video id="camera" style="width: 100%;" autoplay></video>
+
+<!-- Script JavaScript để quét và xác định mã barcode -->
+<script>
+    // Hàm xử lý khi tìm thấy mã barcode
+    function xuLyBarcode(maSanPham) {
+        console.log("Đã quét mã barcode:", maSanPham);
+        // Thực hiện các xử lý khác dựa trên mã barcode, chẳng hạn như truy vấn cơ sở dữ liệu sản phẩm.
+    }
+
+    // Thiết lập QuaggaJS
+    Quagga.init({
+        inputStream: {
+            name: "Live",
+            type: "LiveStream",
+            target: document.querySelector("#camera"),
+        },
+        decoder: {
+            readers: ["ean_reader", "upc_reader", "code_128_reader"],
+        },
+    }, function(err) {
+        if (err) {
+            console.error("Không thể khởi tạo Quagga: ", err);
+            return;
+        }
+        Quagga.start();
+    });
+
+    // Lắng nghe sự kiện khi tìm thấy mã barcode
+    Quagga.onDetected(function(result) {
+        var barcode = result.codeResult.code;
+        // Dừng quét sau khi tìm thấy mã barcode
+        Quagga.stop();
+        // Hiển thị mã barcode và xử lý
+        taoVaHienThiBarcode(barcode, "Sản phẩm quét");
+        xuLyBarcode(barcode);
+    });
+
+    // Hàm tạo và hiển thị mã barcode
+    function taoVaHienThiBarcode(maSanPham, tenSanPham) {
+        // Tạo mã barcode cho sản phẩm
+        JsBarcode("#barcode", maSanPham, {
+            format: "CODE128",
+            displayValue: false,
+        });
+
+        // Lấy ảnh barcode
+        var canvas = document.getElementById("barcode");
+        var barcodeImage = canvas.toDataURL("image/png");
+
+        // Hiển thị hoặc lưu trữ ảnh barcode tương ứng với sản phẩm
+        // (Thực hiện các bước cần thiết, chẳng hạn như đặt src cho thẻ img)
+        console.log("Ảnh barcode đã được tạo:", barcodeImage);
+    }
+</script>
+
+</body>
+</html>

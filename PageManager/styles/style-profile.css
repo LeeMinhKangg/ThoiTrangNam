@@ -1,0 +1,137 @@
+.profile-body {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    /* background-color: whitesmoke; */
+    /* background-color: lightcyan; */
+    background: url('../images/background-profile.jpg');
+    background-size: cover; 
+    color: white;
+    padding-top: 0.2px;
+}
+
+.left-profile {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid rgb(194, 194, 194);
+}
+
+.image-profile {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-profile img {
+    width: 200px;
+    height: 200px;
+    border-radius: 100px;
+    margin-bottom: 10px;
+}
+
+.label-avatar {
+    cursor: pointer;
+    padding: 4px;
+    border: 2px solid gray;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px 0px rgba(0,0,0,0.3);
+    /* color: white; */
+}
+
+#avatarInput {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}
+
+/* #avatarInput[type="file"]::-webkit-file-upload-button {
+    visibility: hidden;
+} */
+
+.name-profile {
+    font-weight: bold;
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+.email-profile {
+    font-size: 24px;
+    color: rgb(161, 161, 161);
+    margin-top: 5px;
+}
+
+.address-profile {
+    font-size: 25px;
+    margin-top: 5px;
+}
+
+.right-profile {
+    flex: 4;
+    /* color: white; */
+}
+
+.back {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-weight: bold;
+    margin: 30px 20px 20px 20px;
+}
+
+.info-profile {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin: 0px 20px;
+}
+
+.input,
+.input-out {
+    width: 300px;
+    height: 50px;
+    border-radius: 5px;
+    border: 2px solid rgb(156, 156, 156);
+    background-color: rgb(220, 220, 220);
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: rgb(83, 83, 83);
+    border: none;
+}
+
+.input:focus,
+.input-out:focus {
+    outline: none;
+}
+
+.back-home,
+.open-edit,
+.title,
+.bill-top,
+.menu,
+.div-menu-top,
+.slogan {
+    -webkit-touch-callout: none; 
+    -webkit-user-select: none;
+    -khtml-user-select: none; 
+    -moz-user-select: none; 
+    -ms-user-select: none; 
+    user-select: none;
+}
+
+.button-save {
+    margin: 20px 15px;
+    text-align: end;
+}
+
+.button-save input {
+    width: 120px;
+}

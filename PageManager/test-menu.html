@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    background-color: lightgray;
+}
+
+.arrow {
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+    width: 0;
+    height: 0;
+    border-left: 20px solid transparent;
+    border-top: 20px solid transparent;
+    border-right: 20px solid lightgray;
+    border-bottom: 20px solid lightgray;
+    transform: rotate(45deg);
+}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="arrow"></div>
+    <p>Your text here</p>
+  </div>
+</body>
+</html>
